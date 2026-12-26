@@ -35,24 +35,24 @@
     "valibot": "^1.5.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
+    "@vitejs/plugin-react": "6.3.1",
     "esbuild": "0.28.2",
     "html-to-image": "1.11.13",
-    "lefthook": "2.1.14",
+    "lefthook": "2.3.3",
     "lz-string": "1.5.0",
-    "oxfmt": "0.70.0",
-    "oxlint": "1.85.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
-    "typescript": "7.0.2",
-    "vite": "8.3.7",
-    "vitest": "5.0.2",
-    "wrangler": "4.142.0"
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.0"
   },
   "engines": {
     "node": ">=22"
