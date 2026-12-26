@@ -222,6 +222,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
     "bedrock_output_config_effort_ceiling": "xhigh",
@@ -262,6 +263,11 @@
     "input_cost_per_token": 1e-5,
     "input_cost_per_token_batches": 5e-6,
     "litellm_provider": "bedrock_converse",
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-fable-5",
+      "region": "us-east-1"
+    },
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
@@ -288,6 +294,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
     "bedrock_output_config_effort_ceiling": "xhigh",
@@ -307,7 +314,12 @@
     "bedrock_provider_config": {
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-fable-5",
+        "region": "us-east-1"
+      }
     }
   },
   "anthropic.claude-fable-5-2": {
@@ -320,6 +332,12 @@
     "input_cost_per_token": 8e-6,
     "input_cost_per_token_batches": 4e-6,
     "litellm_provider": "bedrock_converse",
+    "supports_thinking_block_binding": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-fable-5",
+      "region": "us-east-1"
+    },
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
@@ -340,6 +358,7 @@
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
     "supports_pdf_input": true,
@@ -364,7 +383,12 @@
     "bedrock_provider_config": {
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-fable-5",
+        "region": "us-east-1"
+      }
     }
   },
   "anthropic.claude-haiku-4-5-20251001-v1:0": {
@@ -505,6 +529,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_bedrock_native_structured_output": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
@@ -636,6 +661,7 @@
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
     "supports_native_structured_output": true,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
     "supports_pdf_input": true,
@@ -643,6 +669,7 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_sampling_params": false,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
@@ -939,6 +966,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
     "bedrock_output_config_effort_ceiling": "xhigh",
@@ -1005,6 +1033,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_bedrock_native_structured_output": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
@@ -1069,6 +1098,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
@@ -1136,6 +1166,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
@@ -1183,7 +1214,12 @@
     "bedrock_provider_config": {
       "converse_supports_strict_tools": false,
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-opus-5-5",
+        "region": "us-east-1"
+      }
     },
     "cache_creation_input_token_cost": 5e-6,
     "cache_creation_input_token_cost_above_1hr": 8e-6,
@@ -1212,6 +1248,7 @@
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
     "supports_pdf_input": true,
@@ -1219,12 +1256,18 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_sampling_params": false,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-opus-5-5",
+      "region": "us-east-1"
+    }
   },
   "anthropic.claude-sonnet-4-20250514-v1:0": {
     "cache_creation_input_token_cost": 3.75e-6,
@@ -1435,6 +1478,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_bedrock_native_structured_output": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
@@ -1508,6 +1552,7 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_bedrock_native_structured_output": true,
     "supports_max_reasoning_effort": true,
     "supports_output_config": true,
@@ -1556,7 +1601,12 @@
       "converse_supports_strict_tools": false,
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-opus-5-5",
+        "region": "us-east-1"
+      }
     },
     "cache_creation_input_token_cost": 2.5e-6,
     "cache_creation_input_token_cost_above_1hr": 4e-6,
@@ -1585,6 +1635,7 @@
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
     "supports_native_structured_output": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "supports_output_config": true,
     "supports_parallel_tool_use_config": true,
     "supports_pdf_input": true,
@@ -1592,12 +1643,18 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_sampling_params": false,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-opus-5-5",
+      "region": "us-east-1"
+    }
   },
   "anthropic.claude-v1": {
     "anthropic_chat_model_config": {
@@ -1797,6 +1854,7 @@
     "supports_response_schema": true,
     "supports_sampling_params": false,
     "supports_speed": true,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_web_search": true,
@@ -1834,6 +1892,11 @@
     "mode": "chat",
     "output_cost_per_token": 5e-6,
     "output_cost_per_token_batches": 2.5e-6,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -1844,6 +1907,7 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": true,
+    "supports_web_search": true,
     "prompt_cache_min_tokens": 4096,
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
     "anthropic_chat_model_config": {
@@ -1868,6 +1932,11 @@
     "mode": "chat",
     "output_cost_per_token": 5e-6,
     "output_cost_per_token_batches": 2.5e-6,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -2094,6 +2163,7 @@
       "search_context_size_medium": 0.01
     },
     "supports_adaptive_thinking": true,
+    "supports_thinking_block_binding": true,
     "thinking_always_on": true,
     "supports_mid_conversation_system": true,
     "supports_assistant_prefill": false,
@@ -2742,6 +2812,7 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_sampling_params": false,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_web_search": true,
@@ -3116,6 +3187,7 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_sampling_params": false,
+    "supports_thinking_block_binding": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_web_search": true,
