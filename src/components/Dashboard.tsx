@@ -277,7 +277,7 @@ function dateKey(date: Date): string {
 function filterCalendarRange(
   entries: NormalizedEntry[],
   range: DashboardRangeId,
-  today: Date,
+  today = new Date(),
 ): NormalizedEntry[] {
   const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
   const end = new Date(start);
@@ -438,7 +438,6 @@ export function Dashboard({ data }: Props) {
     setRemoval(null);
   }
   const pickerCharts = availableCharts;
-  const today = new Date();
   function projectAnalysisEntries(
     selected: NormalizedEntry[],
     requestedGranularity: TimeGranularity,
@@ -488,7 +487,7 @@ export function Dashboard({ data }: Props) {
         ? dashboardBaseEntries(baseEntries)
         : panel.range === "all"
           ? baseEntries
-          : filterCalendarRange(baseEntries, panel.range, today);
+          : filterCalendarRange(baseEntries, panel.range);
     }
     if (panel.id === "analysis" && panel.granularity && panel.granularity !== granularity) {
       const selected =
@@ -496,7 +495,7 @@ export function Dashboard({ data }: Props) {
           ? dashboardBaseEntries(baseEntries)
           : panel.range === "all"
             ? baseEntries
-            : filterCalendarRange(baseEntries, panel.range, today);
+            : filterCalendarRange(baseEntries, panel.range);
       return projectAnalysisEntries(selected, panel.granularity);
     }
     if (panel.range === "dashboard") {
@@ -508,7 +507,7 @@ export function Dashboard({ data }: Props) {
       if (panel.id === "activity" || panel.id === "day-of-week") return dailyEntries;
       return entries;
     }
-    const selected = filterCalendarRange(baseEntries, panel.range, today);
+    const selected = filterCalendarRange(baseEntries, panel.range);
     if (panel.id === "hour-of-day" || (panel.id !== "activity" && granularity === "hourly")) {
       return selected;
     }
@@ -529,7 +528,7 @@ export function Dashboard({ data }: Props) {
           ? dashboardBaseEntries(source.entries)
           : panel.range === "all"
             ? source.entries
-            : filterCalendarRange(source.entries, panel.range, today);
+            : filterCalendarRange(source.entries, panel.range);
       return {
         label: source.label,
         entries: projectAnalysisEntries(selected, requestedGranularity).filter((entry) =>
