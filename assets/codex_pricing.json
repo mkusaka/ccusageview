@@ -4025,7 +4025,7 @@
       "search_context_size_low": 0.01,
       "search_context_size_medium": 0.01
     },
-    "supported_endpoints": ["/v1/chat/completions", "/v1/batch", "/v1/responses"],
+    "supported_endpoints": ["/v1/chat/completions", "/v1/responses"],
     "supported_modalities": ["text", "image"],
     "supported_output_modalities": ["text"],
     "supports_function_calling": true,
