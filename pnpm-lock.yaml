@@ -232,8 +232,8 @@ importers:
         specifier: 0.28.2
         version: 0.28.2
       html-to-image:
-        specifier: 2.3.5
-        version: 2.3.5
+        specifier: 2.3.8
+        version: 2.3.8
       lefthook:
         specifier: 2.3.3
         version: 2.3.3
@@ -1653,8 +1653,8 @@ packages:
     resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
-  html-to-image@2.3.5:
-    resolution: {integrity: sha512-tu3wuiJuIF3NWxzHmS41K1Ba1d31nMZDrscolIockQ4Ex0xiA7GTJQofUDnppz8IQSGxrLnBITN3Na3ToMNCxA==}
+  html-to-image@2.3.8:
+    resolution: {integrity: sha512-4z0ds1DvE7rvIn9PsqTQYDGaHNF0tRxuceHr15RVsmWzN+hoZ66mE7rry7vUwlQSxVEOtNaPnfOKfhSAcM1BHQ==}
 
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
@@ -3077,7 +3077,7 @@ snapshots:
 
   hono@5.0.5: {}
 
-  html-to-image@2.3.5: {}
+  html-to-image@2.3.8: {}
 
   jiti@2.7.0: {}
 
